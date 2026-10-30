@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Spec Kit and folders](Spec-Kit-and-repository-folders)
+- [Spec-driven vs prompt-driven](Spec-driven-vs-prompt-driven-development)
 - [Repository file map](Repository-file-map)
 - [Learning roadmap](File--docs--learning-roadmapdotmd)
 - [Project constitution](File--dotspecify--memory--constitutiondotmd)

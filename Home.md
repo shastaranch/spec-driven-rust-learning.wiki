@@ -10,6 +10,10 @@ Learn Rust and specification-driven development through small CLI exercises.
 4. Read its [plan](File--specs--001-greeting-cli--plandotmd), [tasks](File--specs--001-greeting-cli--tasksdotmd), and [quickstart](File--specs--001-greeting-cli--quickstartdotmd).
 5. Use the [one-to-one repository file map](Repository-file-map) to look up any tracked file.
 
+## Background
+
+- [Spec-driven vs prompt-driven development](Spec-driven-vs-prompt-driven-development): how requirements, prompts, tests, and Spec Kit fit together.
+
 ## Documentation convention
 
 Keep specs, plans, tasks, templates, scripts, and execution evidence in the repository. Keep explanatory walkthroughs of those files in this wiki. Every tracked repo file has one corresponding explanation page, with a backlink to its source. Navigation and shared background pages supplement those mappings.
