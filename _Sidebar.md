@@ -1,0 +1,10 @@
+- [Home](Home)
+- [Spec Kit and folders](Spec-Kit-and-repository-folders)
+- [Repository file map](Repository-file-map)
+- [Learning roadmap](File--docs--learning-roadmapdotmd)
+- [Project constitution](File--dotspecify--memory--constitutiondotmd)
+- Lesson 1
+  - [Specification walkthrough](File--specs--001-greeting-cli--specdotmd)
+  - [Implementation plan](File--specs--001-greeting-cli--plandotmd)
+  - [Tasks](File--specs--001-greeting-cli--tasksdotmd)
+  - [Quickstart](File--specs--001-greeting-cli--quickstartdotmd)
