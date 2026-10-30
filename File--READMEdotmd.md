@@ -5,7 +5,7 @@
 
 ## Purpose
 
-Introduces the project, prerequisites, lesson links, Spec Kit version, Codex skill invocations, and feature-selection commands. Start here after cloning.
+Introduces the project, prerequisites, lesson links, Spec Kit version, Codex skill invocations, feature-selection commands, and links to the cartoon screenplay and AI production prompt pack. Start here after cloning.
 
 ## How to use it
 

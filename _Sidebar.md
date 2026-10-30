@@ -9,3 +9,7 @@
   - [Implementation plan](File--specs--001-greeting-cli--plandotmd)
   - [Tasks](File--specs--001-greeting-cli--tasksdotmd)
   - [Quickstart](File--specs--001-greeting-cli--quickstartdotmd)
+
+- Cartoon introduction
+  - [Screenplay and cast](File--docs--media--computer-history-intro-screenplaydotmd)
+  - [AI production prompts](File--docs--media--computer-history-intro-ai-promptdotmd)

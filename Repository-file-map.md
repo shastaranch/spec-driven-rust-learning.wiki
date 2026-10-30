@@ -41,5 +41,7 @@ Each tracked repository file has exactly one explanation page. Source files rema
 | [`specs/001-greeting-cli/quickstart.md`](https://github.com/shastaranch/spec-driven-rust-learning/blob/main/specs/001-greeting-cli/quickstart.md) | [Greeting CLI run and verification guide](File--specs--001-greeting-cli--quickstartdotmd) |
 | [`specs/001-greeting-cli/spec.md`](https://github.com/shastaranch/spec-driven-rust-learning/blob/main/specs/001-greeting-cli/spec.md) | [Greeting CLI behavior contract](File--specs--001-greeting-cli--specdotmd) |
 | [`specs/001-greeting-cli/tasks.md`](https://github.com/shastaranch/spec-driven-rust-learning/blob/main/specs/001-greeting-cli/tasks.md) | [Greeting CLI work queue](File--specs--001-greeting-cli--tasksdotmd) |
+| [`docs/media/computer-history-intro-screenplay.md`](https://github.com/shastaranch/spec-driven-rust-learning/blob/main/docs/media/computer-history-intro-screenplay.md) | [Cartoon introduction screenplay](File--docs--media--computer-history-intro-screenplaydotmd) |
+| [`docs/media/computer-history-intro-ai-prompt.md`](https://github.com/shastaranch/spec-driven-rust-learning/blob/main/docs/media/computer-history-intro-ai-prompt.md) | [AI cartoon production prompt pack](File--docs--media--computer-history-intro-ai-promptdotmd) |
 
 When adding, renaming, changing, or deleting a repository file, update its matching page and this map. Wiki navigation pages are additional navigation, not extra file mappings.
